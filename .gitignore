@@ -1,0 +1,25 @@
+# build products / downloaded tools (recreated by scripts/install_pi.sh)
+build/
+third_party/
+models/w600k_r50.onnx
+
+# runtime output (attendance data - never commit)
+*.csv
+*.xlsx
+snapshot*.jpg
+
+# photos of enrolled people (private) - only the embeddings in face_gallery.bin are kept
+Known_faces/
+
+# Private face embeddings
+face_gallery.bin
+
+# Split model download parts
+models/*.part*
+
+# InsightFace model files (download separately)
+models/det_10g.onnx
+models/w600k_r50.onnx
+
+# YOLOX model (download separately)
+models/yolox_nano.onnx
